@@ -1,0 +1,128 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi", "Hello", "Hey", "Good morning", "Good evening", "Good afternoon",
+        "Is anyone there?", "What's up", "Howdy", "Greetings",
+        "Hi there", "Hello there", "Hey there", "Yo",
+        "What's going on", "How are you", "How's it going"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi there! What can I do for you?",
+        "Hey! How may I assist you?",
+        "Greetings! How can I be of service?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye", "Goodbye", "See you later", "Thanks bye", "See you",
+        "That's all", "Thank you, goodbye", "Have a good day",
+        "Take care", "Catch you later", "I'm done", "That'll be all",
+        "Peace out", "Farewell", "Until next time"
+      ],
+      "responses": [
+        "Goodbye! Have a great day!",
+        "Thank you for contacting us. Goodbye!",
+        "See you later! Feel free to reach out anytime.",
+        "Take care! We're here if you need us."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "Thanks", "Thank you", "That's helpful", "Thanks a lot", "Thank you so much",
+        "Appreciate it", "Thanks for your help", "Thank you very much",
+        "Perfect, thanks", "Great, thank you", "Awesome, thanks",
+        "I appreciate your help", "Many thanks", "Cheers"
+      ],
+      "responses": [
+        "You're welcome! Happy to help!",
+        "My pleasure! Anything else I can help with?",
+        "Glad I could help! Let me know if you need anything else.",
+        "Anytime! Feel free to ask if you have more questions."
+      ]
+    },
+    {
+      "tag": "order_tracking",
+      "patterns": [
+        "Where is my order?", "Track my order", "Order status", "Check my order",
+        "When will my order arrive?", "Check order tracking", "Order tracking number",
+        "I want to track my package", "Track package", "Where's my package",
+        "Has my order shipped", "When will I get my order", "Delivery status",
+        "Find my order", "Locate my order", "Order location"
+      ],
+      "responses": [
+        "I can help you track your order. Please provide your order number.",
+        "To track your order, I'll need your order ID. Could you share it?",
+        "Let me help you with that. What's your order number?",
+        "Sure! Please give me your order number and I'll check the status."
+      ]
+    },
+    {
+      "tag": "store_hours",
+      "patterns": [
+        "What are your store hours?", "When are you open?", "Store hours",
+        "What time do you close?", "Are you open today?", "Opening hours",
+        "Business hours", "Opening times", "When do you open",
+        "What time do you open", "Hours of operation", "Are you open now",
+        "When are you closed", "What days are you open", "Weekend hours"
+      ],
+      "responses": [
+        "We're open Monday-Friday 9 AM to 8 PM, and Saturday-Sunday 10 AM to 6 PM.",
+        "Our store hours are 9 AM to 8 PM on weekdays and 10 AM to 6 PM on weekends.",
+        "We operate from 9 AM to 8 PM (Mon-Fri) and 10 AM to 6 PM (Sat-Sun)."
+      ]
+    },
+    {
+      "tag": "product_availability",
+      "patterns": [
+        "Do you have this product in stock?", "Is this available?", "In stock?",
+        "Product availability", "Check stock", "Do you have", "Available?",
+        "Can I buy this now?", "Is this item available", "Do you carry this",
+        "Stock status", "Item in stock", "Product in stock", "Can I get this",
+        "Is this product available", "Do you sell this"
+      ],
+      "responses": [
+        "Which product would you like to check availability for?",
+        "I can check stock for you. What product are you interested in?",
+        "Please share the product name or ID to check availability.",
+        "I'd be happy to check that. What's the product name or number?"
+      ]
+    },
+    {
+      "tag": "return_policy",
+      "patterns": [
+        "What is your return policy?", "Can I return this?", "Return policy",
+        "How do I return an item?", "Return process", "Returns",
+        "Refund policy", "Can I get a refund", "How to return",
+        "Exchange policy", "Money back guarantee", "Can I exchange this",
+        "Return timeframe", "Return window", "Refund process"
+      ],
+      "responses": [
+        "We offer 30-day returns on most items. Returns must be in original condition.",
+        "You can return items within 30 days of purchase with the original receipt.",
+        "Our return policy allows returns within 30 days for a full refund.",
+        "We accept returns within 30 days. Items must be unused and in original packaging."
+      ]
+    },
+    {
+      "tag": "payment_methods",
+      "patterns": [
+        "What payment methods do you accept?", "Can I pay with credit card?",
+        "Payment options", "How can I pay?", "Do you accept PayPal?",
+        "Payment methods", "What cards do you accept", "Can I use debit card",
+        "Do you take cash", "Apple Pay accepted", "Google Pay",
+        "Credit card payment", "Payment types", "How to pay", "Accepted payments"
+      ],
+      "responses": [
+        "We accept credit cards, debit cards, PayPal, and digital wallets.",
+        "You can pay using Visa, Mastercard, AmEx, PayPal, or Apple/Google Pay.",
+        "We support all major credit cards, PayPal, and mobile payment options.",
+        "Payment options include credit/debit cards, PayPal, and digital wallets."
+      ]
+    }
+  ]
+}
